@@ -67,12 +67,12 @@ On GitHub: [Penetration Testing Study Notes](https://github.com/AnasAboreeda/Pen
 
 ## Amsterdam right now
 
-<img src="https://openweathermap.org/img/wn/09n@2x.png" alt="Weather icon" width="40" align="left" />
+<img src="https://openweathermap.org/img/wn/04n@2x.png" alt="Weather icon" width="40" align="left" />
 
-**Drizzle - light intensity drizzle**, 6°C (feels like 3°C), humidity 96%.<br />
-<sub>Range 5°C to 7°C · Sunrise 08:48 · Sunset 16:29</sub>
+**Clouds - broken clouds**, 7°C (feels like 6°C), humidity 96%.<br />
+<sub>Range 7°C to 8°C · Sunrise 08:48 · Sunset 16:29</sub>
 
 ---
 
 <sub>I write about AI systems, architecture, cloud, backend and engineering leadership. If that overlaps with what you are building or hiring for, [say hello](https://anascode.com/contact).</sub><br />
-<sub>Last updated Tuesday, 22 December 2026 at 06:14 CET · [README build](https://github.com/Anasaboreeda/Anasaboreeda/actions/workflows/main.yaml)</sub>
+<sub>Last updated Tuesday, 22 December 2026 at 19:39 CET · [README build](https://github.com/Anasaboreeda/Anasaboreeda/actions/workflows/main.yaml)</sub>
