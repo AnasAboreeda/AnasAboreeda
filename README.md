@@ -69,10 +69,10 @@ On GitHub: [Penetration Testing Study Notes](https://github.com/AnasAboreeda/Pen
 
 <img src="https://openweathermap.org/img/wn/09n@2x.png" alt="Weather icon" width="40" align="left" />
 
-**Drizzle - light intensity drizzle rain**, 3°C (feels like -2°C), humidity 96%.<br />
-<sub>Range 3°C to 4°C · Sunrise 08:50 · Sunset 16:36</sub>
+**Rain - light intensity shower rain**, 3°C (feels like 0°C), humidity 94%.<br />
+<sub>Range 2°C to 4°C · Sunrise 08:50 · Sunset 16:37</sub>
 
 ---
 
 <sub>I write about AI systems, architecture, cloud, backend and engineering leadership. If that overlaps with what you are building or hiring for, [say hello](https://anascode.com/contact).</sub><br />
-<sub>Last updated Friday, 1 January 2027 at 20:21 CET · [README build](https://github.com/Anasaboreeda/Anasaboreeda/actions/workflows/main.yaml)</sub>
+<sub>Last updated Saturday, 2 January 2027 at 05:35 CET · [README build](https://github.com/Anasaboreeda/Anasaboreeda/actions/workflows/main.yaml)</sub>
